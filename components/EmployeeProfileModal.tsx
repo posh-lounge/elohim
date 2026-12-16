@@ -888,7 +888,7 @@ const handleSave = async () => {
                       </div>
                       <div className="flex items-center gap-1">
                         <a
-                          href={`/${doc.filePath}`}
+                          href={`${doc.filePath}`}
                           download
                           className="p-2 rounded-lg text-muted hover:text-gold hover:bg-gold/10 transition"
                           title="Download"
